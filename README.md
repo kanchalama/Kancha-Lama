@@ -1,2 +1,0 @@
-# Kancha-Lama
-Quickbite
